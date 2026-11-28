@@ -1,0 +1,124 @@
+{
+  "finite_cases": [
+    {
+      "n": 5,
+      "R_exact": "7/25",
+      "R_float": 0.28,
+      "inscribed_1_over_nm1": "1/4",
+      "ratio_over_inscribed": 1.12,
+      "a_nk": [
+        "1",
+        "0",
+        "5/2",
+        "10/3",
+        "55/8",
+        "37/3"
+      ],
+      "LB_minus_1_at_R": 0.0035515635555555558,
+      "UB_minus_1_at_R": 0.005744170821748436,
+      "margin_2LB_minus_UB_at_R": 0.0013589562893626755,
+      "certified": true
+    },
+    {
+      "n": 6,
+      "R_exact": "11/50",
+      "R_float": 0.22,
+      "inscribed_1_over_nm1": "1/5",
+      "ratio_over_inscribed": 1.1,
+      "a_nk": [
+        "1",
+        "0",
+        "3",
+        "4",
+        "9",
+        "84/5",
+        "31"
+      ],
+      "LB_minus_1_at_R": 0.003175487216,
+      "UB_minus_1_at_R": 0.0019133044742929218,
+      "margin_2LB_minus_UB_at_R": 0.0044376699577070786,
+      "certified": true
+    },
+    {
+      "n": 7,
+      "R_exact": "21/100",
+      "R_float": 0.21,
+      "inscribed_1_over_nm1": "1/6",
+      "ratio_over_inscribed": 1.26,
+      "a_nk": [
+        "1",
+        "0",
+        "7/2",
+        "14/3",
+        "91/8",
+        "329/15",
+        "6083/144",
+        "4721/60"
+      ],
+      "LB_minus_1_at_R": 0.002186834344219,
+      "UB_minus_1_at_R": 0.001581732611291246,
+      "margin_2LB_minus_UB_at_R": 0.002791936077146754,
+      "certified": true
+    },
+    {
+      "n": 8,
+      "R_exact": "1/5",
+      "R_float": 0.2,
+      "inscribed_1_over_nm1": "1/7",
+      "ratio_over_inscribed": 1.4,
+      "a_nk": [
+        "1",
+        "0",
+        "4",
+        "16/3",
+        "14",
+        "416/15",
+        "500/9",
+        "11248/105",
+        "9061/45"
+      ],
+      "LB_minus_1_at_R": 0.0015637577142857144,
+      "UB_minus_1_at_R": 0.0012945453672766577,
+      "margin_2LB_minus_UB_at_R": 0.0018329700612947709,
+      "certified": true
+    },
+    {
+      "n": 9,
+      "R_exact": "19/100",
+      "R_float": 0.19,
+      "inscribed_1_over_nm1": "1/8",
+      "ratio_over_inscribed": 1.52,
+      "a_nk": [
+        "1",
+        "0",
+        "9/2",
+        "6",
+        "135/8",
+        "171/5",
+        "1137/16",
+        "19791/140",
+        "175383/640",
+        "29041/56"
+      ],
+      "LB_minus_1_at_R": 0.001347361765284494,
+      "UB_minus_1_at_R": 0.0010462569215166932,
+      "margin_2LB_minus_UB_at_R": 0.0016484666090522946,
+      "certified": true
+    }
+  ],
+  "all_n_ge_10": {
+    "scope": "All n >= 10 and 0 < ||A - J_n||_F <= n^(-3/4) (strictly > 1/(n-1))",
+    "at_n_equals_10_r_9_50": {
+      "r_ub": "9/50",
+      "r_ub_4_times_n_3": "6561/6250",
+      "x_ub": "21633399/102500000",
+      "x_ub_float": 0.2110575512195122,
+      "pos_r2": "25/27",
+      "two_neg_r2_float": 0.8737381950416502,
+      "ub_r2_float": 0.02933636396164819,
+      "margin_r2_exact": "689235806651287542200069/30161688313218750000000000",
+      "margin_r2_float": 0.022851366922627507
+    },
+    "certified": true
+  }
+}
